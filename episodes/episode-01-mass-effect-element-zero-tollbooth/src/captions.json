@@ -1,0 +1,1381 @@
+{
+    "text":  "Eezo is mineable. Why no homebuilt relays? A deposit cannot copy a shortcut. Element Zero is rare. It forms when supernova energy strikes solid matter. Deposits must be mined and refined before sale. Electricity makes Eezo alter mass. Drive cores use that field for FTL; biotics need Eezo too. Refined material becomes capability. Mass Relays fling ships across distant systems faster than ordinary FTL. Reapers built them; modern species use them, but cannot reproduce the design. More Eezo improves ships, not relay engineering. Nobody pays a fare. Tollbooth means strategic dependence on the inherited shortcut. That answers it: eezo supplies capability; missing engineering blocks homebuilt relays. The monopoly is infrastructure, not a fee. Citadel Credits still buy goods. Eezo buys capability. Relays buy reach. Re-run the audit.",
+    "model":  "whisper.cpp medium.en",
+    "words":  [
+                  {
+                      "word":  "Eezo",
+                      "startMs":  70,
+                      "endMs":  350
+                  },
+                  {
+                      "word":  "is",
+                      "startMs":  350,
+                      "endMs":  590
+                  },
+                  {
+                      "word":  "mineable.",
+                      "startMs":  590,
+                      "endMs":  2010
+                  },
+                  {
+                      "word":  "Why",
+                      "startMs":  2010,
+                      "endMs":  2200
+                  },
+                  {
+                      "word":  "no",
+                      "startMs":  2200,
+                      "endMs":  2380
+                  },
+                  {
+                      "word":  "homebuilt",
+                      "startMs":  2380,
+                      "endMs":  3300
+                  },
+                  {
+                      "word":  "relays?",
+                      "startMs":  3300,
+                      "endMs":  4230
+                  },
+                  {
+                      "word":  "A",
+                      "startMs":  4230,
+                      "endMs":  4250
+                  },
+                  {
+                      "word":  "deposit",
+                      "startMs":  4250,
+                      "endMs":  4770
+                  },
+                  {
+                      "word":  "cannot",
+                      "startMs":  4770,
+                      "endMs":  5330
+                  },
+                  {
+                      "word":  "copy",
+                      "startMs":  5330,
+                      "endMs":  5570
+                  },
+                  {
+                      "word":  "a",
+                      "startMs":  5570,
+                      "endMs":  5600
+                  },
+                  {
+                      "word":  "shortcut.",
+                      "startMs":  5600,
+                      "endMs":  6540
+                  },
+                  {
+                      "word":  "Element",
+                      "startMs":  6540,
+                      "endMs":  6880
+                  },
+                  {
+                      "word":  "Zero",
+                      "startMs":  6880,
+                      "endMs":  7200
+                  },
+                  {
+                      "word":  "is",
+                      "startMs":  7200,
+                      "endMs":  7360
+                  },
+                  {
+                      "word":  "rare.",
+                      "startMs":  7360,
+                      "endMs":  7920
+                  },
+                  {
+                      "word":  "It",
+                      "startMs":  7920,
+                      "endMs":  8070
+                  },
+                  {
+                      "word":  "forms",
+                      "startMs":  8070,
+                      "endMs":  8620
+                  },
+                  {
+                      "word":  "when",
+                      "startMs":  8620,
+                      "endMs":  8800
+                  },
+                  {
+                      "word":  "supernova",
+                      "startMs":  8800,
+                      "endMs":  9520
+                  },
+                  {
+                      "word":  "energy",
+                      "startMs":  9520,
+                      "endMs":  10000
+                  },
+                  {
+                      "word":  "strikes",
+                      "startMs":  10000,
+                      "endMs":  10560
+                  },
+                  {
+                      "word":  "solid",
+                      "startMs":  10560,
+                      "endMs":  10960
+                  },
+                  {
+                      "word":  "matter.",
+                      "startMs":  10960,
+                      "endMs":  11720
+                  },
+                  {
+                      "word":  "Deposits",
+                      "startMs":  11720,
+                      "endMs":  12320
+                  },
+                  {
+                      "word":  "must",
+                      "startMs":  12320,
+                      "endMs":  12640
+                  },
+                  {
+                      "word":  "be",
+                      "startMs":  12640,
+                      "endMs":  12880
+                  },
+                  {
+                      "word":  "mined",
+                      "startMs":  12880,
+                      "endMs":  13280
+                  },
+                  {
+                      "word":  "and",
+                      "startMs":  13280,
+                      "endMs":  13520
+                  },
+                  {
+                      "word":  "refined",
+                      "startMs":  13520,
+                      "endMs":  14110
+                  },
+                  {
+                      "word":  "before",
+                      "startMs":  14110,
+                      "endMs":  14590
+                  },
+                  {
+                      "word":  "sale.",
+                      "startMs":  14590,
+                      "endMs":  15420
+                  },
+                  {
+                      "word":  "Electricity",
+                      "startMs":  15420,
+                      "endMs":  16070
+                  },
+                  {
+                      "word":  "makes",
+                      "startMs":  16070,
+                      "endMs":  16520
+                  },
+                  {
+                      "word":  "Eezo",
+                      "startMs":  16520,
+                      "endMs":  16720
+                  },
+                  {
+                      "word":  "alter",
+                      "startMs":  16720,
+                      "endMs":  17160
+                  },
+                  {
+                      "word":  "mass.",
+                      "startMs":  17160,
+                      "endMs":  17700
+                  },
+                  {
+                      "word":  "Drive",
+                      "startMs":  17700,
+                      "endMs":  18110
+                  },
+                  {
+                      "word":  "cores",
+                      "startMs":  18110,
+                      "endMs":  18520
+                  },
+                  {
+                      "word":  "use",
+                      "startMs":  18520,
+                      "endMs":  18760
+                  },
+                  {
+                      "word":  "that",
+                      "startMs":  18760,
+                      "endMs":  19110
+                  },
+                  {
+                      "word":  "field",
+                      "startMs":  19110,
+                      "endMs":  19600
+                  },
+                  {
+                      "word":  "for",
+                      "startMs":  19600,
+                      "endMs":  20140
+                  },
+                  {
+                      "word":  "FTL;",
+                      "startMs":  20140,
+                      "endMs":  20960
+                  },
+                  {
+                      "word":  "biotics",
+                      "startMs":  20960,
+                      "endMs":  21590
+                  },
+                  {
+                      "word":  "need",
+                      "startMs":  21590,
+                      "endMs":  21980
+                  },
+                  {
+                      "word":  "Eezo",
+                      "startMs":  21980,
+                      "endMs":  22220
+                  },
+                  {
+                      "word":  "too.",
+                      "startMs":  22220,
+                      "endMs":  22740
+                  },
+                  {
+                      "word":  "Refined",
+                      "startMs":  22740,
+                      "endMs":  23390
+                  },
+                  {
+                      "word":  "material",
+                      "startMs":  23390,
+                      "endMs":  24110
+                  },
+                  {
+                      "word":  "becomes",
+                      "startMs":  24110,
+                      "endMs":  24740
+                  },
+                  {
+                      "word":  "capability.",
+                      "startMs":  24740,
+                      "endMs":  26040
+                  },
+                  {
+                      "word":  "Mass",
+                      "startMs":  26040,
+                      "endMs":  26220
+                  },
+                  {
+                      "word":  "Relays",
+                      "startMs":  26220,
+                      "endMs":  26680
+                  },
+                  {
+                      "word":  "fling",
+                      "startMs":  26680,
+                      "endMs":  27060
+                  },
+                  {
+                      "word":  "ships",
+                      "startMs":  27060,
+                      "endMs":  27460
+                  },
+                  {
+                      "word":  "across",
+                      "startMs":  27460,
+                      "endMs":  27920
+                  },
+                  {
+                      "word":  "distant",
+                      "startMs":  27920,
+                      "endMs":  28490
+                  },
+                  {
+                      "word":  "systems",
+                      "startMs":  28490,
+                      "endMs":  29060
+                  },
+                  {
+                      "word":  "faster",
+                      "startMs":  29060,
+                      "endMs":  29550
+                  },
+                  {
+                      "word":  "than",
+                      "startMs":  29550,
+                      "endMs":  29870
+                  },
+                  {
+                      "word":  "ordinary",
+                      "startMs":  29870,
+                      "endMs":  30520
+                  },
+                  {
+                      "word":  "FTL.",
+                      "startMs":  30520,
+                      "endMs":  30970
+                  },
+                  {
+                      "word":  "Reapers",
+                      "startMs":  30970,
+                      "endMs":  31590
+                  },
+                  {
+                      "word":  "built",
+                      "startMs":  31590,
+                      "endMs":  31970
+                  },
+                  {
+                      "word":  "them;",
+                      "startMs":  31970,
+                      "endMs":  32720
+                  },
+                  {
+                      "word":  "modern",
+                      "startMs":  32720,
+                      "endMs":  33020
+                  },
+                  {
+                      "word":  "species",
+                      "startMs":  33020,
+                      "endMs":  33590
+                  },
+                  {
+                      "word":  "use",
+                      "startMs":  33590,
+                      "endMs":  33830
+                  },
+                  {
+                      "word":  "them,",
+                      "startMs":  33830,
+                      "endMs":  34240
+                  },
+                  {
+                      "word":  "but",
+                      "startMs":  34240,
+                      "endMs":  34470
+                  },
+                  {
+                      "word":  "cannot",
+                      "startMs":  34470,
+                      "endMs":  34980
+                  },
+                  {
+                      "word":  "reproduce",
+                      "startMs":  34980,
+                      "endMs":  35620
+                  },
+                  {
+                      "word":  "the",
+                      "startMs":  35620,
+                      "endMs":  35850
+                  },
+                  {
+                      "word":  "design.",
+                      "startMs":  35850,
+                      "endMs":  36540
+                  },
+                  {
+                      "word":  "More",
+                      "startMs":  36540,
+                      "endMs":  36840
+                  },
+                  {
+                      "word":  "Eezo",
+                      "startMs":  36840,
+                      "endMs":  37060
+                  },
+                  {
+                      "word":  "improves",
+                      "startMs":  37060,
+                      "endMs":  37670
+                  },
+                  {
+                      "word":  "ships,",
+                      "startMs":  37670,
+                      "endMs":  38310
+                  },
+                  {
+                      "word":  "not",
+                      "startMs":  38310,
+                      "endMs":  38460
+                  },
+                  {
+                      "word":  "relay",
+                      "startMs":  38460,
+                      "endMs":  38840
+                  },
+                  {
+                      "word":  "engineering.",
+                      "startMs":  38840,
+                      "endMs":  40040
+                  },
+                  {
+                      "word":  "Nobody",
+                      "startMs":  40040,
+                      "endMs":  40400
+                  },
+                  {
+                      "word":  "pays",
+                      "startMs":  40400,
+                      "endMs":  40720
+                  },
+                  {
+                      "word":  "a",
+                      "startMs":  40720,
+                      "endMs":  40770
+                  },
+                  {
+                      "word":  "fare.",
+                      "startMs":  40770,
+                      "endMs":  41120
+                  },
+                  {
+                      "word":  "Tollbooth",
+                      "startMs":  41120,
+                      "endMs":  41900
+                  },
+                  {
+                      "word":  "means",
+                      "startMs":  41900,
+                      "endMs":  42180
+                  },
+                  {
+                      "word":  "strategic",
+                      "startMs":  42180,
+                      "endMs":  42850
+                  },
+                  {
+                      "word":  "dependence",
+                      "startMs":  42850,
+                      "endMs":  43590
+                  },
+                  {
+                      "word":  "on",
+                      "startMs":  43590,
+                      "endMs":  43740
+                  },
+                  {
+                      "word":  "the",
+                      "startMs":  43740,
+                      "endMs":  43960
+                  },
+                  {
+                      "word":  "inherited",
+                      "startMs":  43960,
+                      "endMs":  44630
+                  },
+                  {
+                      "word":  "shortcut.",
+                      "startMs":  44630,
+                      "endMs":  45640
+                  },
+                  {
+                      "word":  "That",
+                      "startMs":  45640,
+                      "endMs":  45810
+                  },
+                  {
+                      "word":  "answers",
+                      "startMs":  45810,
+                      "endMs":  46320
+                  },
+                  {
+                      "word":  "it:",
+                      "startMs":  46320,
+                      "endMs":  46970
+                  },
+                  {
+                      "word":  "eezo",
+                      "startMs":  46970,
+                      "endMs":  47280
+                  },
+                  {
+                      "word":  "supplies",
+                      "startMs":  47280,
+                      "endMs":  47760
+                  },
+                  {
+                      "word":  "capability;",
+                      "startMs":  47760,
+                      "endMs":  48910
+                  },
+                  {
+                      "word":  "missing",
+                      "startMs":  48910,
+                      "endMs":  49120
+                  },
+                  {
+                      "word":  "engineering",
+                      "startMs":  49120,
+                      "endMs":  49870
+                  },
+                  {
+                      "word":  "blocks",
+                      "startMs":  49870,
+                      "endMs":  50300
+                  },
+                  {
+                      "word":  "homebuilt",
+                      "startMs":  50300,
+                      "endMs":  50950
+                  },
+                  {
+                      "word":  "relays.",
+                      "startMs":  50950,
+                      "endMs":  51750
+                  },
+                  {
+                      "word":  "The",
+                      "startMs":  51750,
+                      "endMs":  51800
+                  },
+                  {
+                      "word":  "monopoly",
+                      "startMs":  51800,
+                      "endMs":  52290
+                  },
+                  {
+                      "word":  "is",
+                      "startMs":  52290,
+                      "endMs":  52420
+                  },
+                  {
+                      "word":  "infrastructure,",
+                      "startMs":  52420,
+                      "endMs":  53730
+                  },
+                  {
+                      "word":  "not",
+                      "startMs":  53730,
+                      "endMs":  53840
+                  },
+                  {
+                      "word":  "a",
+                      "startMs":  53840,
+                      "endMs":  54000
+                  },
+                  {
+                      "word":  "fee.",
+                      "startMs":  54000,
+                      "endMs":  54720
+                  },
+                  {
+                      "word":  "Citadel",
+                      "startMs":  54860,
+                      "endMs":  55290
+                  },
+                  {
+                      "word":  "Credits",
+                      "startMs":  55290,
+                      "endMs":  55860
+                  },
+                  {
+                      "word":  "still",
+                      "startMs":  55860,
+                      "endMs":  56270
+                  },
+                  {
+                      "word":  "buy",
+                      "startMs":  56270,
+                      "endMs":  56510
+                  },
+                  {
+                      "word":  "goods.",
+                      "startMs":  56510,
+                      "endMs":  57160
+                  },
+                  {
+                      "word":  "Eezo",
+                      "startMs":  57160,
+                      "endMs":  57400
+                  },
+                  {
+                      "word":  "buys",
+                      "startMs":  57400,
+                      "endMs":  57730
+                  },
+                  {
+                      "word":  "capability.",
+                      "startMs":  57730,
+                      "endMs":  58920
+                  },
+                  {
+                      "word":  "Relays",
+                      "startMs":  58920,
+                      "endMs":  59270
+                  },
+                  {
+                      "word":  "buy",
+                      "startMs":  59270,
+                      "endMs":  59600
+                  },
+                  {
+                      "word":  "reach.",
+                      "startMs":  59600,
+                      "endMs":  60300
+                  },
+                  {
+                      "word":  "Re-run",
+                      "startMs":  60300,
+                      "endMs":  60740
+                  },
+                  {
+                      "word":  "the",
+                      "startMs":  60740,
+                      "endMs":  61040
+                  },
+                  {
+                      "word":  "audit.",
+                      "startMs":  61040,
+                      "endMs":  61360
+                  }
+              ],
+    "pages":  [
+                  {
+                      "text":  "Eezo",
+                      "startMs":  70,
+                      "endMs":  350,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "is",
+                      "startMs":  350,
+                      "endMs":  590,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "mineable.",
+                      "startMs":  590,
+                      "endMs":  1090,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Why no",
+                      "startMs":  2010,
+                      "endMs":  2380,
+                      "wordCount":  2
+                  },
+                  {
+                      "text":  "homebuilt",
+                      "startMs":  2380,
+                      "endMs":  2880,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "relays?",
+                      "startMs":  3300,
+                      "endMs":  3800,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "A",
+                      "startMs":  4230,
+                      "endMs":  4430,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "deposit",
+                      "startMs":  4430,
+                      "endMs":  4770,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "cannot",
+                      "startMs":  4770,
+                      "endMs":  5270,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "copy",
+                      "startMs":  5330,
+                      "endMs":  5570,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "a",
+                      "startMs":  5570,
+                      "endMs":  5770,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "shortcut.",
+                      "startMs":  5770,
+                      "endMs":  6270,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Element",
+                      "startMs":  6540,
+                      "endMs":  6880,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Zero",
+                      "startMs":  6880,
+                      "endMs":  7200,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "is",
+                      "startMs":  7200,
+                      "endMs":  7400,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "rare.",
+                      "startMs":  7400,
+                      "endMs":  7900,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "It",
+                      "startMs":  7920,
+                      "endMs":  8120,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "forms",
+                      "startMs":  8120,
+                      "endMs":  8620,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "when",
+                      "startMs":  8620,
+                      "endMs":  8820,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "supernova",
+                      "startMs":  8820,
+                      "endMs":  9320,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "energy",
+                      "startMs":  9520,
+                      "endMs":  10000,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "strikes",
+                      "startMs":  10000,
+                      "endMs":  10500,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "solid",
+                      "startMs":  10560,
+                      "endMs":  10960,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "matter.",
+                      "startMs":  10960,
+                      "endMs":  11460,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Deposits",
+                      "startMs":  11720,
+                      "endMs":  12220,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "must",
+                      "startMs":  12320,
+                      "endMs":  12640,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "be",
+                      "startMs":  12640,
+                      "endMs":  12880,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "mined",
+                      "startMs":  12880,
+                      "endMs":  13280,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "and",
+                      "startMs":  13280,
+                      "endMs":  13520,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "refined",
+                      "startMs":  13520,
+                      "endMs":  14020,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "before",
+                      "startMs":  14110,
+                      "endMs":  14590,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "sale.",
+                      "startMs":  14590,
+                      "endMs":  15090,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Electricity",
+                      "startMs":  15420,
+                      "endMs":  15920,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "makes",
+                      "startMs":  16070,
+                      "endMs":  16520,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Eezo",
+                      "startMs":  16520,
+                      "endMs":  16720,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "alter",
+                      "startMs":  16720,
+                      "endMs":  17160,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "mass.",
+                      "startMs":  17160,
+                      "endMs":  17660,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Drive",
+                      "startMs":  17700,
+                      "endMs":  18110,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "cores",
+                      "startMs":  18110,
+                      "endMs":  18520,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "use",
+                      "startMs":  18520,
+                      "endMs":  18760,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "that",
+                      "startMs":  18760,
+                      "endMs":  19110,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "field",
+                      "startMs":  19110,
+                      "endMs":  19600,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "for",
+                      "startMs":  19600,
+                      "endMs":  20100,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "FTL;",
+                      "startMs":  20140,
+                      "endMs":  20640,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "biotics",
+                      "startMs":  20960,
+                      "endMs":  21460,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "need",
+                      "startMs":  21590,
+                      "endMs":  21980,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Eezo",
+                      "startMs":  21980,
+                      "endMs":  22220,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "too.",
+                      "startMs":  22220,
+                      "endMs":  22720,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Refined",
+                      "startMs":  22740,
+                      "endMs":  23240,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "material",
+                      "startMs":  23390,
+                      "endMs":  23890,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "becomes",
+                      "startMs":  24110,
+                      "endMs":  24610,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "capability.",
+                      "startMs":  24740,
+                      "endMs":  25240,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Mass",
+                      "startMs":  26040,
+                      "endMs":  26240,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Relays",
+                      "startMs":  26240,
+                      "endMs":  26680,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "fling",
+                      "startMs":  26680,
+                      "endMs":  27060,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "ships",
+                      "startMs":  27060,
+                      "endMs":  27460,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "across",
+                      "startMs":  27460,
+                      "endMs":  27920,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "distant",
+                      "startMs":  27920,
+                      "endMs":  28420,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "systems",
+                      "startMs":  28490,
+                      "endMs":  28990,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "faster",
+                      "startMs":  29060,
+                      "endMs":  29550,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "than",
+                      "startMs":  29550,
+                      "endMs":  29870,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "ordinary",
+                      "startMs":  29870,
+                      "endMs":  30370,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "FTL.",
+                      "startMs":  30520,
+                      "endMs":  30970,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Reapers",
+                      "startMs":  30970,
+                      "endMs":  31470,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "built",
+                      "startMs":  31590,
+                      "endMs":  31970,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "them;",
+                      "startMs":  31970,
+                      "endMs":  32470,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "modern",
+                      "startMs":  32720,
+                      "endMs":  33020,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "species",
+                      "startMs":  33020,
+                      "endMs":  33520,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "use",
+                      "startMs":  33590,
+                      "endMs":  33830,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "them,",
+                      "startMs":  33830,
+                      "endMs":  34240,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "but",
+                      "startMs":  34240,
+                      "endMs":  34470,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "cannot",
+                      "startMs":  34470,
+                      "endMs":  34970,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "reproduce",
+                      "startMs":  34980,
+                      "endMs":  35480,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "the",
+                      "startMs":  35620,
+                      "endMs":  35850,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "design.",
+                      "startMs":  35850,
+                      "endMs":  36350,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "More",
+                      "startMs":  36540,
+                      "endMs":  36840,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Eezo",
+                      "startMs":  36840,
+                      "endMs":  37060,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "improves",
+                      "startMs":  37060,
+                      "endMs":  37560,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "ships,",
+                      "startMs":  37670,
+                      "endMs":  38170,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "not",
+                      "startMs":  38310,
+                      "endMs":  38510,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "relay",
+                      "startMs":  38510,
+                      "endMs":  38840,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "engineering.",
+                      "startMs":  38840,
+                      "endMs":  39340,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Nobody",
+                      "startMs":  40040,
+                      "endMs":  40400,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "pays",
+                      "startMs":  40400,
+                      "endMs":  40720,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "a fare.",
+                      "startMs":  40720,
+                      "endMs":  41120,
+                      "wordCount":  2
+                  },
+                  {
+                      "text":  "Tollbooth",
+                      "startMs":  41120,
+                      "endMs":  41620,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "means",
+                      "startMs":  41900,
+                      "endMs":  42180,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "strategic",
+                      "startMs":  42180,
+                      "endMs":  42680,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "dependence",
+                      "startMs":  42850,
+                      "endMs":  43350,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "on the",
+                      "startMs":  43590,
+                      "endMs":  43960,
+                      "wordCount":  2
+                  },
+                  {
+                      "text":  "inherited",
+                      "startMs":  43960,
+                      "endMs":  44460,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "shortcut.",
+                      "startMs":  44630,
+                      "endMs":  45130,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "That",
+                      "startMs":  45640,
+                      "endMs":  45840,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "answers",
+                      "startMs":  45840,
+                      "endMs":  46320,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "it:",
+                      "startMs":  46320,
+                      "endMs":  46820,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "eezo",
+                      "startMs":  46970,
+                      "endMs":  47280,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "supplies",
+                      "startMs":  47280,
+                      "endMs":  47760,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "capability;",
+                      "startMs":  47760,
+                      "endMs":  48260,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "missing",
+                      "startMs":  48910,
+                      "endMs":  49120,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "engineering",
+                      "startMs":  49120,
+                      "endMs":  49620,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "blocks",
+                      "startMs":  49870,
+                      "endMs":  50300,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "homebuilt",
+                      "startMs":  50300,
+                      "endMs":  50800,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "relays.",
+                      "startMs":  50950,
+                      "endMs":  51450,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "The",
+                      "startMs":  51750,
+                      "endMs":  51950,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "monopoly",
+                      "startMs":  51950,
+                      "endMs":  52290,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "is",
+                      "startMs":  52290,
+                      "endMs":  52490,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "infrastructure,",
+                      "startMs":  52490,
+                      "endMs":  52990,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "not a",
+                      "startMs":  53730,
+                      "endMs":  54000,
+                      "wordCount":  2
+                  },
+                  {
+                      "text":  "fee.",
+                      "startMs":  54000,
+                      "endMs":  54500,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Citadel",
+                      "startMs":  54860,
+                      "endMs":  55290,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Credits",
+                      "startMs":  55290,
+                      "endMs":  55790,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "still",
+                      "startMs":  55860,
+                      "endMs":  56270,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "buy",
+                      "startMs":  56270,
+                      "endMs":  56510,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "goods.",
+                      "startMs":  56510,
+                      "endMs":  57010,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Eezo",
+                      "startMs":  57160,
+                      "endMs":  57400,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "buys",
+                      "startMs":  57400,
+                      "endMs":  57730,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "capability.",
+                      "startMs":  57730,
+                      "endMs":  58230,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Relays",
+                      "startMs":  58920,
+                      "endMs":  59270,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "buy",
+                      "startMs":  59270,
+                      "endMs":  59600,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "reach.",
+                      "startMs":  59600,
+                      "endMs":  60100,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "Re-run",
+                      "startMs":  60300,
+                      "endMs":  60740,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "the",
+                      "startMs":  60740,
+                      "endMs":  61040,
+                      "wordCount":  1
+                  },
+                  {
+                      "text":  "audit.",
+                      "startMs":  61040,
+                      "endMs":  61360,
+                      "wordCount":  1
+                  }
+              ]
+}

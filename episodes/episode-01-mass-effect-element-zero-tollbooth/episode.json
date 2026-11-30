@@ -1,0 +1,38 @@
+{
+  "episode": "EPISODE 01 // MASS EFFECT — The Element Zero Tollbooth",
+  "episodeNumber": 1,
+  "universe": "Mass Effect",
+  "universeCode": "MASS EFFECT",
+  "topic": "Eezo scarcity and the inherited Mass Relay network as constraints on interstellar mobility.",
+  "title": "EPISODE 01 // MASS EFFECT — The Element Zero Tollbooth",
+  "hookHeadline": "EEZO IS MINEABLE. RELAYS AREN'T.",
+  "openLoopHeadline": "WHY CAN'T ANY SPECIES BUILD ONE?",
+  "argument": {
+    "one_idea": "Citadel Credits are a valid exchange currency, but Eezo scarcity and the irreproducible Mass Relay network set the real ceiling on interstellar mobility.",
+    "open_loop": "If Eezo can be mined, why can't any species build a Mass Relay?",
+    "tension_gap": "Viewers treat Credits as the underlying wealth and relays as free public roads; the real constraint is scarce Eezo plus network technology no current species can reproduce."
+  },
+  "argumentRefinement": "Keep the requested Tollbooth title and metaphor. The script states that no fare is collected and treats the bottleneck as infrastructure dependence. Citadel Credits remain a real exchange currency.",
+  "scarcity": {
+    "surfaceCurrency": "Citadel Credits",
+    "surfaceCurrencyIsDecoy": false,
+    "irreducibleScarceInput": "Element Zero (Eezo)",
+    "bottleneck": "An inherited Mass Relay network whose design contemporary species cannot reproduce",
+    "hardScarcityCap": "Rare Eezo deposits and relay engineering beyond current species' capability",
+    "mechanism": "Eezo responds to electric current by changing mass; refined Eezo enables valuable technologies such as mass-effect drive cores and biotics. Relays provide an incomparable transit shortcut, but no contemporary species can reproduce their design. There is no per-jump fare; the tollbooth is strategic dependence on fixed infrastructure."
+  },
+  "analogy": "Tollbooth as strategic dependence on infrastructure; explicitly not a literal fare.",
+  "format": { "width": 1080, "height": 1920, "fps": 30, "durationSec": 60, "durationInFrames": 1800, "codec": "h264", "composition": "VectorAudit" },
+  "direction": "Y2K Gen X Soft Club x Matrix CRT; locked; see PROMPT.md and design.md",
+  "wireframeGrammar": {
+    "summary": "Three nested, counter-rotating torus rings frame a bright Eezo core on a restrained axial transit vector.",
+    "rings": { "geometry": "torusGeometry", "count": 3, "counterRotating": true, "edges": { "threshold": 15, "color": "#16E06B" }, "occludedCore": { "meshBasicMaterial": "#070D0A", "polygonOffset": true, "polygonOffsetFactor": 1 }, "pinchScaleVariationMax": 0.015 },
+    "core": { "color": "#FF5E1A", "name": "Eezo", "geometry": "octahedronGeometry", "pulseScaleVariationMax": 0.015 },
+    "axialTransitVector": { "type": "cylinderGeometry", "color": "#16E06B", "packets": { "instancedMesh": true, "geometry": "BoxGeometry", "colors": ["#FF5E1A", "#16E06B"], "seed": "vector-audit-" + "frame", "motion": "Math.sin(t)" } },
+    "palette": { "void": "#070D0A", "phosphor": "#16E06B", "slate": "#D2DCE2", "scarcity": "#FF5E1A", "telemetry": "#E2F7EB", "grid": "#0C2417" },
+    "shellUnchanged": true
+  },
+  "retention": { "oneLaw": true, "oneIdea": true, "openLoopClosedInPayoff": true, "hookFrame0": true, "zeroGreetings": true, "oneAnalogy": true },
+  "audio": { "ttsModel": "fish-audio/s2.1-pro-free:free", "ttsFallback": "deepgram/flux-tts:free", "endpoint": "https://openrouter.ai/api/v1/audio/speech", "responseFormat": "mp3", "sampleRateHz": 44100, "cost": 0, "never": "heygen/heygen-voice-1-turbo:free", "captions": { "windowMs": [200, 500], "wordsPerPage": [1, 3], "transcription": "local whisper.cpp medium.en; token timestamps", "neverHandGuess": true } },
+  "visionQA": { "model": "nvidia/nemotron-3.5-super-vl:free", "fallback": "google/gemma-4-31b-it:free", "stills": [0, 900, 1799], "checks": ["frame0 non-black legible hook in vector-audit HUD", "wireframe #16E06B/#FF5E1A visible and unclipped", "top 230px and bottom 288px safe areas clear"], "renderOnlyOnPass": true }
+}
