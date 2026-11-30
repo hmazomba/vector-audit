@@ -177,10 +177,11 @@ export const VectorAuditTerminal: React.FC<{
 
   return (
     <AbsoluteFill style={{ backgroundColor: COLOR.void, fontFamily: "monospace", color: COLOR.text }}>
-      <ThreeCanvas width={width} height={height}>
+      {/* Frame-derived props invalidate the preview; avoid a second, continuous render loop. */}
+      <ThreeCanvas width={width} height={height} frameloop="demand">
         <ambientLight intensity={0.25} />
         <pointLight position={[3, 4, 5]} intensity={1.25} color={COLOR.phosphor} />
-        <perspectiveCamera makeDefault position={cameraPosition} rotation={cameraRotation} fov={fov} near={0.1} far={100} />
+        <perspectiveCamera position={cameraPosition} rotation={cameraRotation} fov={fov} near={0.1} far={100} />
         <gridHelper args={[24, 24, COLOR.phosphor, COLOR.grid]} position={[0, -2.2, 0]} />
 
         <group position={[0, 0.23, 0]} rotation={[0.08, shot.yaw, 0]} scale={enter}>
