@@ -1,0 +1,17 @@
+{
+  "sourceText": "Eezo is mineable. Why no homebuilt relays? A deposit cannot copy a shortcut. Element Zero is rare. It forms when supernova energy strikes solid matter. Deposits must be mined and refined before sale. Electricity makes Eezo alter mass. Drive cores use that field for FTL; biotics need Eezo too. Refined material becomes capability. Mass Relays fling ships across distant systems faster than ordinary FTL. Reapers built them; modern species use them, but cannot reproduce the design. More Eezo improves ships, not relay engineering. Nobody pays a fare. Tollbooth means strategic dependence on the inherited shortcut. That answers it: eezo supplies capability; missing engineering blocks homebuilt relays. The monopoly is infrastructure, not a fee. Citadel Credits still buy goods. Eezo buys capability. Relays buy reach. Re-run the audit.",
+  "ttsModel": "fish-audio/s2.1-pro-free:free",
+  "fallback": "deepgram/flux-tts:free",
+  "generationId": "gen-tts-1795897827-s1kAuR1eWh6g4owDlwP5",
+  "responseContentType": "audio/mpeg",
+  "responseFormat": "mp3",
+  "codec": "mp3",
+  "sampleRateHz": 44100,
+  "bytes": 987263,
+  "transcription": {
+    "method": "local whisper.cpp",
+    "model": "medium.en",
+    "wordCount": 127,
+    "captionPageCount": 123
+  }
+}
